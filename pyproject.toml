@@ -1,5 +1,5 @@
 [project]
-name = "mercari-mcp"
+name = "iflow-mcp_msr2903-mercari-mcp"
 version = "0.1.0"
 description = "A FastMCP server to search Mercari Japan."
 requires-python = ">=3.10"
@@ -11,6 +11,9 @@ dependencies = [
     "mercari==2.2.1",
     "pydantic>=2.0",
 ]
+
+[project.scripts]
+iflow-mcp_msr2903-mercari-mcp = "server:mercari_mcp.run"
 
 [tool.setuptools]
 py-modules = ["server", "check_server"]

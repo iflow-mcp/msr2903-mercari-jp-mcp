@@ -3,9 +3,9 @@ from mercari import (MercariOrder, MercariSearchStatus, MercariSort, search)
 from pydantic import Field
 from fastmcp import FastMCP
 
-mercari_mcp = FastMCP(name="MercariSearchComplete", dependencies=["mercari"])
+mercari_mcp = FastMCP(name="MercariSearchComplete")
 
-@mercari_mcp.tool(name="search_mercari_jp", 
+@mercari_mcp.tool(name="search_mercari_jp",
                 description="""Search Mercari for items, excluding keywords and filtering by price and specific model name.
                 Args:
                     keyword (str): The main keyword to search for (e.g., 'iPhone15 Pro 256GB'). Optimize this to ensure the product name is correct, sometimes it has to be in Japanese.
